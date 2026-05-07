@@ -1,0 +1,84 @@
+h1{
+    font-family: arial;
+    font-size: 250%;
+    margin: 20px;
+    padding: 0px;
+    text-align: center;
+    color: rgb(33, 33, 165);
+}
+body{
+  background-color: aliceblue;
+}
+
+
+button{
+   padding: 20px;
+   margin: 23px;
+   font-size: 6px;
+ 
+
+}
+
+/*.emoji{
+    font-size: 40px;
+    margin: 10px;
+    cursor: pointer;
+    padding: 120px 200px ;
+    
+}
+    */
+button.emoji{
+    font-size: 40px;
+    padding: 20px;
+    margin:15px;
+    border-radius: 50px;
+    border: 2px solid #ccc;
+    background-color: #f0f0f0;
+    transition: transform 0.2s;
+}
+button.emoji{
+transform: scale(1.1);
+}
+ p{
+    font-family: arial;
+    font-size: 30px;
+    margin: 40px;
+    padding: 20px;
+    border: 21px solid rgb(255, 0, 179);
+    
+}
+h3{
+    font-family: arial;
+    font-size: 30px;
+    margin: 70px;
+    padding: 20px;
+    border: 21px solid rgba(0, 0, 255, 0.5);
+}
+h2{
+    font-family: arial;
+    font-size: 30px;
+    margin: 20px;
+    padding: 5px;
+    border: 21px solid rgba(0, 0, 255, 0.596);
+}
+h4{
+   font-family: arial;
+    font-size: 30px;
+    margin: 30px;
+    padding: 10px;  
+    text-align: center;
+}
+#pierre{
+    background-color: #22C55E;
+}
+
+#papier{
+    background-color:#FACC15;
+}
+
+#Ciseaux{
+    background-color: #E4444F;
+}
+
+
+
